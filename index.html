@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploreNusa – Pariwisata Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">ExploreNusa</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#destinasi">Destinasi</a></li>
+                <li><a href="#promo">Promo</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Jelajahi Keindahan Indonesia</h1>
+            <p>Destinasi terbaik mulai dari pantai, gunung, budaya, sampai wisata kuliner.</p>
+            <button id="ctaBtn">Mulai Eksplor</button>
+        </div>
+    </section>
+
+    <!-- Destinasi Section -->
+    <section id="destinasi" class="destinasi">
+        <h2>Destinasi Populer</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="https://i.ibb.co/F5BWS3p/bali.jpg" alt="Bali">
+                <h3>Bali</h3>
+                <p>Pulau Dewata dengan pantai eksotis dan budaya yang unik.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://i.ibb.co/T89TjBV/labuan-bajo.jpg" alt="Labuan Bajo">
+                <h3>Labuan Bajo</h3>
+                <p>Keindahan alam dan rumah bagi Komodo yang mendunia.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://i.ibb.co/vcYHwb5/bromo.jpg" alt="Bromo">
+                <h3>Gunung Bromo</h3>
+                <p>Pemandangan matahari terbit terbaik di Indonesia.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Promo Section -->
+    <section id="promo" class="promo">
+        <h2>Promo Spesial</h2>
+        <p>Dapatkan diskon perjalanan hingga <strong>30%</strong> untuk destinasi favorit!</p>
+        <button class="promo-btn">Lihat Promo</button>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="kontak">
+        <h2>Hubungi Kami</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Nama Anda" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 ExploreNusa. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
